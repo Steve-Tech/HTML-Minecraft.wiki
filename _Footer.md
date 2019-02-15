@@ -1,1 +1,1 @@
-This site is not an official Minecraft product, nor is it approved by or associated with Mojang.
+**NOTE:** This site is not an official Minecraft product, nor is it approved by or associated with Mojang.
