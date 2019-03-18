@@ -13,3 +13,4 @@ When modifying the template some experience with HTML (and CSS) would be helpful
 - [x] Add some footer text (and make it clear that I don't own Minecraft)
 - [ ] Make the flashing text scale down as more text is added
 - [ ] Make the flashing text change
+- [ ] Make a World/Server Selection Menu
